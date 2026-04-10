@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Teste meinen Retell Voice Assistenten</title>
+
+  <!-- Google reCAPTCHA v3 -->
+  <script src="https://www.google.com/recaptcha/api.js?render=YOUR_GOOGLE_RECAPTCHA_SITE_KEY"></script>
+
+  <!-- Retell Callback Widget -->
+  <script
+    id="retell-widget"
+    src="https://dashboard.retellai.com/retell-widget.js"
+    type="module"
+    data-public-key="YOUR_RETELL_PUBLIC_KEY"
+    data-agent-id="YOUR_VOICE_AGENT_ID"
+    data-widget="callback"
+    data-phone-number="+15551234567"
+    data-title="Rückruf anfordern"
+    data-countries="US,CA,GB"
+    data-tc="https://example.com/datenschutz"
+    data-color="#2563EB"
+    data-recaptcha-key="YOUR_GOOGLE_RECAPTCHA_SITE_KEY"
+  ></script>
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 2rem;
+      background: #f3f4f6;
+    }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+    }
+    p {
+      max-width: 600px;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h1>Teste meinen Retell Voice Assistenten</h1>
+  <p>
+    Klicke auf den Telefon-Button unten rechts, gib deine Telefonnummer ein
+    und du wirst automatisch von meinem KI-Assistenten angerufen.
+  </p>
+</body>
+</html>
